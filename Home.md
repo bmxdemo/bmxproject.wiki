@@ -23,7 +23,7 @@ Past telecon wiki pages: [[160425|telecon_160425]], [[160429|telecon_160429]]
 
 ## Reading lists
 
-# Receiver design
+### Receiver design
 
  * [C-BASS](papers/King_CBASS_RX_1310.7129.pdf)
  * [Planck LFI 1](papers/Mennella_aa12849-09.pdf)
@@ -31,6 +31,6 @@ Past telecon wiki pages: [[160425|telecon_160425]], [[160429|telecon_160429]]
  * [XFFTS1](papers/Klein 2012 FFTSpect aa18864-12.pdf)
  * [XFFTS2](papers/XFFTS Manual_2015.pdf)
 
-# The wedge
+### The wedge
  * [Thyagarajan 2015](http://arxiv.org/pdf/1502.07596.pdf) - I find this paper the easiest to follow.
  
