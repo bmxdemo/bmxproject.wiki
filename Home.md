@@ -24,4 +24,4 @@ Past telecon wiki pages: [[160425|telecon_160425]], [[160429|telecon_160429]]
 ## Reading lists
 
 # Receiver design
-[C-BASS | papers/King_CBASS_RX_1310.7129.pdf]
+[C-BASS](papers/King_CBASS_RX_1310.7129.pdf)
