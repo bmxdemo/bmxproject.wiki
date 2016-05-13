@@ -34,3 +34,5 @@ Past telecon wiki pages: [[160425|telecon_160425]], [[160429|telecon_160429]]
 ### The wedge
  * [Thyagarajan 2015](http://arxiv.org/pdf/1502.07596.pdf) - I find this paper the easiest to follow.
  
+### CRIME code
+ * [Alonso 2014](http://arxiv.org/pdf/1405.1751v2.pdf) -- code we use for mockmaking.
