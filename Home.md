@@ -18,7 +18,8 @@ Connection information:
         (see all numbers - http://bluejeans.com/numbers)
     2) Enter Conference ID: 137035999
 
-Past telecon wiki pages: [[160425|telecon_160425]], [[160429|telecon_160429]], [[160519|telecon_160519.md]], [[160607|email_160607.md]]
+Past telecon wiki pages: [[160425|telecon_160425]], [[160429|telecon_160429]], [[160519|telecon_160519.md]], [[160607|email_160607.md]],
+[[160630|telecon_160630.md]]
 
 
 ## Reading lists
