@@ -27,17 +27,16 @@ UBS 2.0 (which should deliver 500Mbs).
 
 TODO:
 
-*) JH to investigate why is download so very slow
-*) JH to investigate if we can talk to the board outside GUI walled
+* JH to investigate why is download so very slow
+* JH to investigate if we can talk to the board outside GUI walled
 garden
-*) JH to investigate if we can convince board to give us 4 most
+* JH to investigate if we can convince board to give us 4 most
 significant bits and control individual gain (which would decrease
 dead time and the expense of less dynamic range)
-
-*) JH+SR to take further data:
-- attach to signal generator and take pure tones at various amplitudes
-- terminate an amplifier with 50Ohm and feed pure noise
-- attach the log-period antenna and pick up crap in our vicinity
+* JH+SR to take further data:
+  - attach to signal generator and take pure tones at various amplitudes
+  - terminate an amplifier with 50Ohm and feed pure noise
+  - attach the log-period antenna and pick up crap in our vicinity
 
 Dish and Site
 -------------
@@ -89,13 +88,13 @@ Things doable by end of July.
 
 TODO:
 
-*) AS and PS to investigate what is the optimal way of getting parts
+* AS and PS to investigate what is the optimal way of getting parts
  machined without shit hitting the fan
-*) AS and PS to investigate how to deal with the right amount of
+* AS and PS to investigate how to deal with the right amount of
  safety supervision
-*) PS + ES to do a test screw of post-box "temporary" hold
-*) POC to investigate about RFI-optical transducers
-*) Evan + Sabry to work out photogrammetry
+* PS + ES to do a test screw of post-box "temporary" hold
+* POC to investigate about RFI-optical transducers
+* Evan + Sabry to work out photogrammetry
 
 
 Feedhorn
@@ -124,11 +123,11 @@ Again, provision target is end of July.
 
 TODO:
 
-*) RG + JM to further optimize the design over next few days
-*) RG + JM to incorporate tone injection coupling into OMT
-*) RG + JM to build a prototype and confirm calculations by using
+* RG + JM to further optimize the design over next few days
+* RG + JM to incorporate tone injection coupling into OMT
+* RG + JM to build a prototype and confirm calculations by using
 network analyzer and two of those OMTs coupling to each other.
-*) JM + student to work out horn production and coupling to the OMT
+* JM + student to work out horn production and coupling to the OMT
 
 
 Frontend electronics
@@ -140,10 +139,9 @@ low-pass filter, although POC has spotted the other.
 SR talked about AD9914 digital signal generator. It can all a lot of
 what we want. THe demo board costs $600 and you talk to it via USB.
 
-*) POC to make sure we have low pass filter as it is really essential
+* POC to make sure we have low pass filter as it is really essential
  and also look for 90 deg hybrid.
-
-*) SR to order DDS demo + board and learn how to drive it. Then test
+* SR to order DDS demo + board and learn how to drive it. Then test
  whether we can actually drive it by taking it JH where they can
  attach it to the ADC.
 
@@ -160,10 +158,10 @@ if two much "folding" is used.
 
 TODO:
 
-*) AS to test backed on GPU cluster
-*) AS to spec out proper front end machine and talk to JH about how to
+* AS to test backed on GPU cluster
+* AS to spec out proper front end machine and talk to JH about how to
 be able to connect these pieces together
-*) AS to do some monter carlos to investigate possible loss of SNR
+* AS to do some monter carlos to investigate possible loss of SNR
 with this technique
 
 
@@ -178,7 +176,7 @@ and long-integeration on site and go for single-dish more focused
 observations at the princeton site.
 
 TODO:
-*) AS/POC to organise a BNL crew expedition to Princeton in
+* AS/POC to organise a BNL crew expedition to Princeton in
 August and talk to Marlow and Jarosik.
 
 
