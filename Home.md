@@ -2,6 +2,10 @@
 
 Wiki is used for documentation and telecon logs. Open issues and tasks tracked under issues.
 
+## Logbook
+
+The [BMX logbook](https://github.com/bmxdemo/bmxproject/blob/docs/logbook/index.md) is a permanent record of completed work. Please post here for posterity. The Github issues tab can be used for anything else.
+
 ## Telecons
 
 Telecons are held on Thursdays at 4pm EST.
