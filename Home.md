@@ -4,7 +4,7 @@ Wiki is used for documentation and telecon logs. Open issues and tasks tracked u
 
 ## Logbook
 
-The [BMX logbook](https://github.com/bmxdemo/bmxproject/blob/docs/logbook/index.md) is a permanent record of completed work. Please post here for posterity. The Github issues tab can be used for quick comments, discussion, and anything else.
+The [BMX logbook](https://github.com/bmxdemo/bmxproject/blob/master/logbook/index.md) is a permanent record of completed work. Please post here for posterity. The Github issues tab can be used for quick comments, discussion, and anything else.
 
 ## Telecons
 
