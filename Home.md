@@ -6,6 +6,10 @@ Wiki is used for documentation and telecon logs. Open issues and tasks tracked u
 
 The [BMX logbook](https://github.com/bmxdemo/bmxproject/blob/master/logbook/index.md) is a permanent record of completed work. Please post here for posterity. The Github issues tab can be used for quick comments, discussion, and anything else.
 
+## Orders archive, photos, and CAD models
+
+This [external site](http://www.cosmo.bnl.gov/www/bmx/) hosts files too big for git (like photos and CAD models) and has an email orders archive. If you order parts, please cc bmx@rcf2.rhic.bnl.gov and it will be automatically added.
+
 ## Telecons
 
 Telecons are held on Thursdays at 4pm EST.
