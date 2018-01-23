@@ -8,7 +8,7 @@ The [BMX logbook](https://github.com/bmxdemo/bmxproject/blob/master/logbook/inde
 
 ## Orders archive, photos, and CAD models
 
-This [external site](http://www.cosmo.bnl.gov/www/bmx/) hosts files too big for git (like photos and CAD models) and has an email orders archive. If you order parts, please cc bmx@rcf2.rhic.bnl.gov and it will be automatically added.
+This [external site](http://www.cosmo.bnl.gov/www/bmx/) hosts files too big for git (like photos and CAD models) and has an email orders archive. If you order parts, please cc bmx@rlnx00.rhic.bnl.gov and it will be automatically added.
 
 ## Telecons
 
