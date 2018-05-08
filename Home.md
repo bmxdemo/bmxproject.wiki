@@ -12,7 +12,7 @@ This [external site](http://www.cosmo.bnl.gov/www/bmx/) hosts files too big for 
 
 ## Telecons
 
-Telecons are held on Thursdays at 4pm EST.
+Telecons are held on Tuesdays at 11AM EST.
 Connection information:
 
     To join the Meeting:
