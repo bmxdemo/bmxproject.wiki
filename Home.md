@@ -6,6 +6,11 @@ Wiki is used for documentation and telecon logs. Open issues and tasks tracked u
 
 The [BMX logbook](https://github.com/bmxdemo/bmxproject/blob/master/logbook/index.md) is a permanent record of completed work. Please post here for posterity. The Github issues tab can be used for quick comments, discussion, and anything else.
 
+
+## BMX Experimental Configuration Log
+
+The [BMX_Config_Log](https://github.com/bmxdemo/bmxproject/blob/master/obslog/BMX_config_log.txt) is a human-readable chronology of changes to the BMX experimental configuration. Update this file with dates and comments when changes are made. (For example, if you change the polarization/data channel configuration, update this file. Otherwise, analysis using data that spans this time period will unwittingly include data from both polarizations.) This will help explain observed changes in collected data and hopefully prevent improper inclusion of data in analysis.
+
 ## Orders archive, photos, and CAD models
 
 This [external site](http://www.cosmo.bnl.gov/www/bmx/) hosts files too big for git (like photos and CAD models) and has an email orders archive. If you order parts, please cc bmx@rlnx00.rhic.bnl.gov and it will be automatically added.
