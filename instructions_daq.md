@@ -45,7 +45,7 @@ On the captain node (bmxdaq1) you can enable Key passing, by pressing ~ sufficie
 ```
 Sample number=8287290, gpu_fail=5, Cycle 0.010519s (< 0.030504s), KeyPass: 1
 ```
-You should open the bmxdaq and check out the magic that happens if you press keys like W or X.
+You should open the bmxdaq2 and check out the magic that happens if you press keys like W or X. Note that keypass need to be enabled (and will show as enabled) only on bmxdaq1. 
 
 To start data saving, press W, to stop it, press X. Enabling keypass will synchronize this to withing on 30ms sample between two machines.
 
