@@ -15,6 +15,10 @@ The [BMX_Config_Log](https://github.com/bmxdemo/bmxproject/blob/master/obslog/BM
 
 This [external site](http://www.cosmo.bnl.gov/www/bmx/) hosts files too big for git (like photos and CAD models) and has an email orders archive. If you order parts, please cc bmx@rlnx00.rhic.bnl.gov and it will be automatically added.
 
+## Instructions for running DAQ
+
+Instructions for starting DAQ, calibrating time delays, etc, can be found [[here|instructions_daq]].
+
 ## Telecons
 
 Telecons are held on Tuesdays at 11AM EST.
