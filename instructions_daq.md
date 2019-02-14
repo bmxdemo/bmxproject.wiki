@@ -41,7 +41,7 @@ The full ringbuffer (Fill number is 100%) means we can dump the past 2 second of
 
 Different keys do different things. 
 
-On the captain node (bmxdaq1) you can enable Key passing, by pressing ~ sufficient number of times. This is as dump as it sounds, any keypass pressed on bmxdaq1 will be passed to bmxdaq2 as if pressed on that computer at exactly the same time. The display will show this as enabled in the first line:
+On the captain node (bmxdaq1) you can enable Key passing, by pressing ~ sufficient number of times. This is as dumb as it sounds, any keypass pressed on bmxdaq1 will be passed to bmxdaq2 as if pressed on that computer at exactly the same time. The display will show this as enabled in the first line:
 ```
 Sample number=8287290, gpu_fail=5, Cycle 0.010519s (< 0.030504s), KeyPass: 1
 ```
