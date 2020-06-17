@@ -1,6 +1,14 @@
-## Running daq on bmxdaq1 and bmxdaq2
+### Connecting laptop to the network
 
-We start DAQ separately, on both machines inside the screen environment.
+There is the BMX windows laptop with all crucial software installed. You should simply connects its ethernet cable to the router inside the tent and disable wifi. The default network configuration for wired network should make everything working -- if not see if the correct wired network profile is enabled.
+
+### Connecting to bmx1/2 machines.
+
+On desktop you will see a `putty` and an X-server installed. You only need to start X-server if you want to show live data, for simply starting daq putty is sufficient. Open putty and you should see two profiles, one each for bmx1 and bmx2. Connect to either -- you need to know the password which Anže can supply.
+
+### Running / checking on daq on bmxdaq1 and bmxdaq2
+
+We start DAQ separately, on both machines inside the screen environment. The daq runs from `bmxdaq/daq` directory.
 
 To get there, type the following as the user `bmx`:
 
@@ -13,29 +21,24 @@ From this screen `C-A d` will take you back to the normal terminal. If no screen
 
 ```
 
+
 ### Basic system health.
 Running `daq.out` will display a continous stream of health messages.
-The most important to look for is `gpu_fail`:
 
+The most important are the following:
+ * Power levels should have rms in each channel around 4-6. Less than 1 indicates dead power supply. Around 10 indicates a very strong GPS satellite overhead. More than 10 means run away.
 ```
- Sample number=8272850, gpu_fail=5, Cycle 0.008518s (< 0.030504s), KeyPass: 0
+CH1 mean/rms: 0.183319 5.200748   CH2 mean/rms: -0.093384 5.126043
+CH3 mean/rms: 1.063263 5.136931   CH4 mean/rms: 0.223022 4.855801
 ```
-
-`gpu_fail` counts how many time the GPU couldn't cope with the hose of data and gave up by dropping a sample. This number will usually rise from zero to anything like 0 to 20 on the startup, as the things settle but it *should not be increasing in time*. If it is, something is not right.
-
-The second number to look at is rate number:
+ * Sanity of CH2. Digitizers have funny quirk when CH2 would go into a funny state. We have some heurstics to check for that. If it doesn't say "OK" below, you need to restart digitizers until it does (not more than 2-3 times):
 ```
-Measured dt for card 11511: 30.456681 ms, rate=1101.710080 MHz
-Measured dt for card 11510: 30.448928 ms, rate=1101.990528 MHz
+CH2 check : 0.398983 / 0.420730 :  OK
 ```
-This shows the effective sampling rate as measured by the onboard clock. Again, it will jump around a little, but shouldn't be radically different from 1.1GSs which we are running our digitizer on.
-
-The third number is the ringbuffer fill:
+ * Digitizer calibration state - if zeros below, delays have not been calibrated and the fringes between two digitizers will be off.
 ```
-Ringbuffer:  Card 1: 028   Card 2:  028 Fill: 100 
+DCal: OK: 198/200  Val -0.009363 +- -1952.257812ms Applied delay: 0B+0S 0B+10299S
 ```
-The full ringbuffer (Fill number is 100%) means we can dump the past 2 second of data. This is less crucial, but the system has been designed that this should be possible and number dropping below 100 indicates that something is not quite right, although less fatal then `gpu_fail` parameter.
-
 
 ### Commanding input
 
@@ -80,3 +83,35 @@ When you just want to fiddle with something on the system:
  * Do whatever you wanted to do.
  * Re-enable writing when leaving by pressing W.
  * Exit screen
+
+### Plotting live spectrum
+
+While digitizers is running *and writing the spectrum* and you have an X-server running, run
+`py/plotLive.py` from the `~/bmxdaq` directory. It has some options, which you can access by saying `py/plotLive.py --help`
+
+
+### Old stuff
+
+The most important to look for is `gpu_fail`:
+
+```
+ Sample number=8272850, gpu_fail=5, Cycle 0.008518s (< 0.030504s), KeyPass: 0
+```
+
+`gpu_fail` counts how many time the GPU couldn't cope with the hose of data and gave up by dropping a sample. This number will usually rise from zero to anything like 0 to 20 on the startup, as the things settle but it *should not be increasing in time*. If it is, something is not right.
+
+The second number to look at is rate number:
+```
+Measured dt for card 11511: 30.456681 ms, rate=1101.710080 MHz
+Measured dt for card 11510: 30.448928 ms, rate=1101.990528 MHz
+```
+This shows the effective sampling rate as measured by the onboard clock. Again, it will jump around a little, but shouldn't be radically different from 1.1GSs which we are running our digitizer on.
+
+The third number is the ringbuffer fill:
+```
+Ringbuffer:  Card 1: 028   Card 2:  028 Fill: 100 
+```
+The full ringbuffer (Fill number is 100%) means we can dump the past 2 second of data. This is less crucial, but the system has been designed that this should be possible and number dropping below 100 indicates that something is not quite right, although less fatal then `gpu_fail` parameter.
+
+
+
