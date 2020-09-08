@@ -35,6 +35,8 @@ Connection information:
         (see all numbers - http://bluejeans.com/numbers)
     2) Enter Conference ID: 137035999
 
+Telecon [[live notes|https://docs.google.com/document/d/1QsSEo8x0CIS4mVRjm3tqFuKpkxgBN2E9_EdUCK5x5lc/edit?usp=sharing]].
+
 Past telecon wiki pages: [[160425|telecon_160425]], [[160429|telecon_160429]], [[160519|telecon_160519]], [[160607|email_160607]],
 [[160630|telecon_160630]]
 
