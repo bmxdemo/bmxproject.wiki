@@ -21,7 +21,7 @@ Instructions for starting DAQ, calibrating time delays, etc, can be found [[here
 
 ## Telecons
 
-Telecons are held on Tuesdays at 11AM EST.
+Telecons are held on Tuesdays at 8.30AM EST.
 Connection information:
 
     To join the Meeting:
